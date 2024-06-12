@@ -2,7 +2,7 @@ Device support status:
 
 | Device                | Adapter             | Status  | Comments   
 | --------------------- | ------------------- | ------- | ---------- 
-| Starkey Arc AI        | ASUS USB-BT500      | Partial | Works reliably for one ear. Does not use DLE as expected. |
+| [Starkey Arc AI](https://github.com/thewierdnut/asha_pipewire_sink/wiki/Starkey-Arc-AI)        | ASUS USB-BT500      | Partial | Works reliably for one ear. Does not use DLE as expected. |
 | Starkey Arc AI        | Intel Wi-Fi 6 AX200 | Good    | Have to force 2M PHY on, but works for both ears.         |
 | Starkey Arc AI        | Intel Wi-Fi 6 AX210 | Fair    | Works, some stuttering over time                          |
 | Signias Stylettos AX  | Intel AX211         | Poor    | Works in one ear for a few minutes at a time.             |
