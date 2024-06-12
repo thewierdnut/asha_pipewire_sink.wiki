@@ -15,7 +15,7 @@ The left side tends to drop if you connect it second. I don't know if this is a 
 Sending a AudioControlPoint &lt;&lt;stop&gt;&gt; command does not result in a AudioStatusPoint notification. 
 
 ## Bluetooth Services:
-
+I've only listed the services/characteristics of which I have gleaned some information. 
 ### Service 896c9518-d4ea-11e1-af45-58b035fea743
 Some sort of hearing aid status service. This is similar to 7d74f4bd-c74a-4431-862c-cce884371592, but some of the characteristics are formatted differently, or use different units. 
 | UUID | Flags | Notes |
@@ -49,5 +49,11 @@ Another hearing aid status service, similar to 896c9518-d4ea-11e1-af45-58b035fea
 | UUID | Flags | Notes |
 |------|-------|-------|
 |f3f594f9-e210-48f3-85e2-4b0cf235a9d3|notify,read,write| Hearing aid volume (not streaming volume). Ranges from 0 to 255, and sends notifications when you use the external volume buttons |
+|7be94a55-8d91-4592-bc0f-ea3664ccd3a9|read,write| The currently active "memory"|
+|a391c6f1-20bb-495a-abbf-2017098fbc61|notify,read,write| Not sure, but it changes to 05 when streaming audio, then goes back to 00 when stopped. |
+|497eeb9e-b194-4f35-bc82-36fd300482a6|read| ascii serial number of paired device|
+|c97d21d3-d79d-4df8-9230-bb33fa805f4e|read| ascii serial number of this device|
+|24e1dff3-ae90-41bf-bfbd-2cf8df42bf87|notify, read| Battery level, from 0 to 10|
 
-
+### Service 8341f2b4-c013-4f04-8197-c4cdb42e26dc
+I don't know what this is, but three out of the four characteristics crash the hearing aid when I attempt to read them. 
