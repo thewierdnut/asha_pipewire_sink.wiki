@@ -35,7 +35,7 @@ Some sort of device status/logging mechanism.
 |38278651-76d7-4dee-83d8-894f3fa6bb99|notify| I get notifications from this all the time. I'll add some details below|
 
 #### 38278651-76d7-4dee-83d8-894f3fa6bb99 behavior
-This seems to have a two byte header, followed by a variable number of packets
+This seems to have a two byte header, followed by a variable number of bytes.
 | Header | Body      | Description | Notes |
 |--------|-----------|-------------|-------|
 | 00 14  | MM VV 00  | Volume changed. MM is 1 if muted, 0 otherwise, VV is value from 0 to 255 | This gets sent whenever I change the volume, either by writing to f3f594f9-e210-48f3-85e2-4b0cf235a9d3 or using the buttons on the hearing aid|
