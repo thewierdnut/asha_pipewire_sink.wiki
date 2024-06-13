@@ -12,7 +12,7 @@
 I've only listed the services/characteristics of which I have gleaned some information. 
 
 ### Service 7d74f4bd-c74a-4431-862c-cce884371592 
-Another hearing aid status service, similar to 896c9518-d4ea-11e1-af45-58b035fea743
+This seems to be identical to the starkey service with the same uuid.
 | UUID | Flags | Notes |
 |------|-------|-------|
 |f3f594f9-e210-48f3-85e2-4b0cf235a9d3|notify,read,write| Hearing aid volume (not streaming volume). Ranges from 0 to 255, and sends notifications when you use the external volume buttons |
