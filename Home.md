@@ -7,4 +7,4 @@ Device support status:
 | Starkey Arc AI        | Intel Wi-Fi 6 AX210 | Fair    | Works, some stuttering over time                          |
 | Signias Stylettos AX  | Intel AX211         | Poor    | Works in one ear for a few minutes at a time.             |
 | MED-EL Hearing Device | Intel Wi-Fi 6 AX200 | Fair    | Stereo works, some stuttering                             |
-| Oticon More 1         | Intel Wi-Fi 6 AX200 | Fair    | Mono works reliably, stereo drops a lot of traffic        |
+| [Oticon More 1](https://github.com/thewierdnut/asha_pipewire_sink/wiki/Oticon-More-1) | Intel Wi-Fi 6 AX200 | Good    | Works well, unless another device tries to take it over.        |
