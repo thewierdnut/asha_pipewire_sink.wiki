@@ -3,9 +3,9 @@
 |------------------------|-------------|
 |Manufacturer Name       | Oticon      |
 |Model number            | More 1      |
-|Software revision string| 6.11.1.0.0  |
-|Firmware revision string| 6.11.1.0.0  |
-|Hardware revision string| "R02 "      |
+|Software revision string| 1.4.4       |
+|Firmware revision string| ""          |
+|Hardware revision string| rel_5.4_34.0|
 
 
 ## Bluetooth Services:
