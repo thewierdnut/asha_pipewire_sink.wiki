@@ -8,6 +8,8 @@
 |Hardware revision string| rel_5.4_34.0|
 
 
+These results may also apply to some rebranded phillips devices as well. See [comment here](https://github.com/thewierdnut/asha_pipewire_sink/issues/1#issuecomment-2167965501)
+
 ## Bluetooth Services:
 I've only listed the services/characteristics of which I have gleaned some information. 
 
