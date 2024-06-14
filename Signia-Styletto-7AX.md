@@ -20,4 +20,4 @@ I've only listed the services/characteristics of which we have gleaned some info
 |c97d21d3-d79d-4df8-9230-bb33fa805f4e|read| ascii serial number of this device|
 |24e1dff3-ae90-41bf-bfbd-2cf8df42bf87|notify, read| Battery level, from 0 to 10|
 |4656d3ac-c2df-4096-96e7-713580b69ccd|notify, read, write| Profile index |
-|a391c6f1-20bb-495a-abbf-2017098fbc61|notify, read, write| Profile index |
+|a391c6f1-20bb-495a-abbf-2017098fbc61|notify, read, write| Profile index. Can change the profile by writing to the left device|
