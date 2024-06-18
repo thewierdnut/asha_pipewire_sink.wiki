@@ -9,3 +9,4 @@ Device support status:
 | MED-EL Hearing Device | Intel Wi-Fi 6 AX200 | Fair    | Stereo works, some stuttering                             |
 | [Oticon More 1](https://github.com/thewierdnut/asha_pipewire_sink/wiki/Oticon-More-1) | Intel Wi-Fi 6 AX200 | Good    | Works well, unless another device tries to take it over.        |
 | Oticon Real 1 Minirite R | Intel AX210 | Good | Stable, as long as 2M PHY is enabled |
+| Bernafon Alpha 3 ITC | Foxconn / Hon Hai MediaTek | Poor | Disconnects after several seconds|
