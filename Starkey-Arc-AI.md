@@ -40,7 +40,7 @@ This seems to have a two byte header, followed by a variable number of bytes.
 |--------|-----------|-------------|-------|
 | 00 14  | MM VV 00  | Volume changed. MM is 1 if muted, 0 otherwise, VV is value from 0 to 255 | This gets sent whenever I change the volume, either by writing to f3f594f9-e210-48f3-85e2-4b0cf235a9d3 or using the buttons on the hearing aid|
 | 01 94  | MM        | MM 00 when muted, 01 otherwise. | This is triggered whenever I mute/unmute, but also when I start/stop streaming. I don't think it is directly related to the mute status, but may be indicating some other feature |
-| 00 34  | SS        | ASHA stream state, 01 to start, 02 to stop, 03 status. | Seems to match whatever the most recent ASHA ACP opcode was |
+| 00 34  | SS        | Stream state, 01 Started?, 02 stop, 03 buffering?. | ACP Start goes from 03 -> 01. ACP Stop goes to 02 |
 | 00 24  | SS        | 05 when streaming 00 when not. | I haven't seen other values. Notifications and value matches a391c6f1-20bb-495a-abbf-2017098fbc61 |
 
 
