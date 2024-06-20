@@ -51,7 +51,7 @@ This service seems to be present on other hearing devices as well, and these hea
 |------|-------|-------|
 |f3f594f9-e210-48f3-85e2-4b0cf235a9d3|notify,read,write| Hearing aid volume (not streaming volume). Ranges from 0 to 255, and sends notifications when you use the external volume buttons |
 |7be94a55-8d91-4592-bc0f-ea3664ccd3a9|read,write| The currently active "memory"|
-|a391c6f1-20bb-495a-abbf-2017098fbc61|notify,read,write| Not sure, but it changes to 05 when streaming audio, then goes back to 00 when stopped. |
+|a391c6f1-20bb-495a-abbf-2017098fbc61|notify,read,write| Profile index? Related to 7be94a55-8d91-4592-bc0f-ea3664ccd3a9 |
 |497eeb9e-b194-4f35-bc82-36fd300482a6|read| ascii serial number of paired device|
 |c97d21d3-d79d-4df8-9230-bb33fa805f4e|read| ascii serial number of this device|
 |24e1dff3-ae90-41bf-bfbd-2cf8df42bf87|notify, read| Battery level, from 0 to 10|
