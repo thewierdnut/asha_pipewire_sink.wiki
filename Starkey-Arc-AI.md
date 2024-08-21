@@ -26,7 +26,7 @@ Some sort of hearing aid status service. This is similar to 7d74f4bd-c74a-4431-8
 |896c9950-d4ea-11e1-af56-58b035fea743|read|Ascii serial number of remote device|
 |896c9932-d4ea-11e1-af55-58b035fea743|read|Ascii serial number of this device|
 |896c990a-d4ea-11e1-af54-58b035fea743|read|0 for left, 1 for right, 2 for cross|
-|60fb6208-9b02-468e-aba8-b702dd6f543a|notify,read|Two byte value. The first byte is battery level in percent. I don't know what the second byte is, but it is 05 most of the time, then switches to 00 when the battery gets low|
+|60fb6208-9b02-468e-aba8-b702dd6f543a|notify,read|Two byte value. The first byte is battery level in percent. Second byte is a bit field, where 0 is eeprom access threshold, and 2 is optical sensor threshold|
 
 ### Service 48ddf118-efd0-48fc-8f44-b9b8e17be397
 Some sort of device status/logging mechanism.
