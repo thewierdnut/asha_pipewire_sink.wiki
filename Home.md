@@ -12,5 +12,5 @@ Device support status:
 | Oticon Real 1 Minirite R | Intel AX210 | Good | Stable, as long as 2M PHY is enabled |
 | Bernafon Alpha 3 ITC | Foxconn / Hon Hai MediaTek | Good | Requires CAP_NET_RAW access to set the celength |
 | Bernafon Alpha 3 ITC | Intel AX200 | Good | Some audio drops, but stable. |
-| Cochlear Nucleus 7   | MediaTek MT7922 | None | Does not work. This device initiates its own parameter update, which causes the kernel to ignore any parameter we set |
+| Cochlear Nucleus 7   | MediaTek MT7922 | None | Does not work. This device initiates its own parameter update, which causes the kernel to ignore any parameter we set. Recommend setting CAP_NET_RAW on the asha_pipewire_sink binary. |
 | Cochlear Nucleus 7   | BCM20703A1 | Poor | Requires CAP_NET_RAW, Extremely low range |
