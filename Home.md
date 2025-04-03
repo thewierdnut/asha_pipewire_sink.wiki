@@ -16,6 +16,5 @@ Device support status:
 | Bernafon Alpha 3 ITC | Intel AX200 | Good | Some audio drops, but stable. |
 | Cochlear Nucleus 7   | MediaTek MT7922 | None | Does not work. This device initiates its own parameter update, which causes the kernel to ignore any parameter we set. Recommend setting CAP_NET_RAW on the asha_pipewire_sink binary. |
 | Cochlear Nucleus 7   | BCM20703A1 | Poor | Requires CAP_NET_RAW, Extremely low range |
-| Cochlear Nucleus 7   | BCM20703A1 | Poor | Requires CAP_NET_RAW, Extremely low range |
 | TruHearing TH 7      | Lite-On 04ca:4005 | Poor | One ear works for a few seconds at a time. This Lite-On chip does not appear to support DLE |
 |Signia Pure Charge&Go IX 7| Intel Wi-Fi 6 AX200 | Good| Basically Stable|
