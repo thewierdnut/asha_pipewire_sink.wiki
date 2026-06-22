@@ -21,3 +21,4 @@ Device support status:
 |Signia Pure Charge&Go IX 7| Intel Wi-Fi 6 AX200 | Good| Basically Stable|
 | TruHearing TH 7      | Lite-On 04ca:4005 | Poor | One ear works for a few seconds at a time. This Lite-On chip does not appear to support DLE |
 | Widex Moment 330 | Edimax BT8500 | Bad | A few seconds of time for just one ear. Traces show that this dongle does not use DLE. |
+| Resound Vivia 4060S | Mediatek MT7921 | Poor | Audio works for about 30 seconds at a time. |
