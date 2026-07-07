@@ -10,7 +10,7 @@ These are the primary hearing-aids used by the developer to test with.
 |Hardware revision string| "R02 "      |
 
 ## Quirks:
-The left side tends to drop if you connect it second. I don't know if this is a asha_pipewire_sink bug, or something with these hearing-aids. Connecting the hearing-aids before streaming, or connecting the left hearing-aid first works fine. 
+The left side tends to drop if you connect it second. I don't know if this is a asha_pipewire_sink bug, or something with these hearing-aids. Connecting the hearing-aids before streaming, or connecting the left hearing-aid first works fine. This behavior went away after an HA firmware update.
 
 Sending a AudioControlPoint &lt;&lt;stop&gt;&gt; command does not result in a AudioStatusPoint notification. 
 
